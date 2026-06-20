@@ -1,0 +1,26 @@
+{
+  "scope": "2026-06 completed cohorts",
+  "renewal_rate": 0.5,
+  "renewal_unit_price": 999,
+  "paid_cost": 10000,
+  "paid_example_count": 100,
+  "nonpaid_cost": 0,
+  "nonpaid_example_count": 50,
+  "orders": [
+    {
+      "uid": "example-001",
+      "segment": "paid",
+      "amount": 1999
+    },
+    {
+      "uid": "example-002",
+      "segment": "nonpaid",
+      "amount": 1999
+    },
+    {
+      "uid": "example-002",
+      "segment": "nonpaid",
+      "amount": 1999
+    }
+  ]
+}

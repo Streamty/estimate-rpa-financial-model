@@ -1,0 +1,4 @@
+interface:
+  display_name: "RPA 财务模型估算"
+  short_description: "按整体、投放、非投放三类口径估算RPA、续费收入和利润"
+  default_prompt: "Use $estimate-rpa-financial-model to calculate and update an RPA financial model from the latest cohort data."
